@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#d9e8e4"/>
+    </linearGradient>
+    <linearGradient id="ceiling" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8ddd0"/>
+      <stop offset="1" stop-color="#d8cbb8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- ceiling band -->
+  <rect x="0" y="0" width="1200" height="120" fill="url(#ceiling)"/>
+  <rect x="0" y="120" width="1200" height="6" fill="#0f4c4c" opacity="0.15"/>
+  <!-- wall hint -->
+  <rect x="0" y="126" width="1200" height="504" fill="#f7efdd" opacity="0.5"/>
+  <!-- smoke detector mounted on ceiling -->
+  <g>
+    <ellipse cx="600" cy="128" rx="190" ry="26" fill="#0f4c4c" opacity="0.12"/>
+    <rect x="440" y="60" width="320" height="66" rx="33" fill="#ffffff"/>
+    <rect x="440" y="60" width="320" height="66" rx="33" fill="none" stroke="#0f4c4c" stroke-width="4"/>
+    <!-- vents -->
+    <g stroke="#0f4c4c" stroke-width="5" stroke-linecap="round" opacity="0.55">
+      <path d="M480 84 H520 M480 102 H520"/>
+      <path d="M680 84 H720 M680 102 H720"/>
+    </g>
+    <!-- centre button + LED -->
+    <circle cx="600" cy="93" r="16" fill="#0f4c4c"/>
+    <circle cx="600" cy="93" r="7" fill="#fdf6e3"/>
+    <circle cx="648" cy="93" r="6" fill="#c0392b"/>
+    <circle cx="648" cy="93" r="10" fill="none" stroke="#c0392b" stroke-width="2" opacity="0.5"/>
+  </g>
+  <!-- cutaway: sensing chamber with light beam -->
+  <g>
+    <rect x="330" y="330" width="540" height="220" rx="18" fill="#0f4c4c"/>
+    <rect x="346" y="346" width="508" height="188" rx="12" fill="#123f3f"/>
+    <!-- LED beam -->
+    <polygon points="380,470 700,380 700,470" fill="#f5c542" opacity="0.28"/>
+    <polygon points="380,470 700,440 700,500" fill="#f5c542" opacity="0.45"/>
+    <circle cx="380" cy="470" r="14" fill="#f5c542"/>
+    <circle cx="380" cy="470" r="22" fill="none" stroke="#f5c542" stroke-width="3" opacity="0.6"/>
+    <!-- sensor -->
+    <rect x="700" y="420" width="60" height="60" rx="8" fill="#eaf6f5"/>
+    <rect x="712" y="432" width="36" height="36" rx="6" fill="#0f766e"/>
+    <circle cx="730" cy="450" r="10" fill="#f5c542"/>
+    <!-- smoke particles scattering the beam -->
+    <g fill="#eaf6f5" opacity="0.85">
+      <circle cx="520" cy="430" r="7"/><circle cx="560" cy="400" r="5"/><circle cx="600" cy="440" r="8"/>
+      <circle cx="640" cy="410" r="5"/><circle cx="580" cy="480" r="6"/><circle cx="660" cy="470" r="7"/>
+      <circle cx="500" cy="480" r="5"/><circle cx="620" cy="500" r="5"/>
+    </g>
+    <text x="600" y="580" font-family="Georgia, serif" font-size="24" fill="#fdf6e3" text-anchor="middle">Smoke scatters the beam onto the sensor</text>
+  </g>
+  <!-- drifting smoke wisps -->
+  <g stroke="#8a9a94" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.65">
+    <path d="M300 560 C 260 500, 330 470, 300 420 C 280 385, 320 360, 310 330"/>
+    <path d="M920 570 C 960 510, 890 480, 920 430 C 940 395, 900 370, 910 335"/>
+  </g>
+  <g fill="#8a9a94" opacity="0.5">
+    <circle cx="305" cy="330" r="10"/><circle cx="915" cy="335" r="10"/>
+  </g>
+</svg>
