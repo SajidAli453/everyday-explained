@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#d9e8e4"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf6f5"/>
+      <stop offset="1" stop-color="#c8e4e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- faint grid across the background -->
+  <g stroke="#0f4c4c" stroke-width="2" opacity="0.08">
+    <path d="M100 0 V630 M260 0 V630 M420 0 V630 M580 0 V630 M740 0 V630 M900 0 V630 M1060 0 V630"/>
+    <path d="M0 105 H1200 M0 210 H1200 M0 315 H1200 M0 420 H1200 M0 525 H1200"/>
+  </g>
+  <!-- phone -->
+  <g>
+    <rect x="470" y="45" width="260" height="540" rx="34" fill="#0f4c4c"/>
+    <rect x="488" y="63" width="224" height="486" rx="24" fill="url(#screen)"/>
+    <!-- speaker + home indicator -->
+    <rect x="575" y="56" width="50" height="7" rx="3.5" fill="#0a3333"/>
+    <rect x="585" y="528" width="30" height="6" rx="3" fill="#0f4c4c" opacity="0.55"/>
+    <!-- sensing grid on the screen -->
+    <g stroke="#0f766e" stroke-width="2" opacity="0.45">
+      <path d="M520 63 V549 M560 63 V549 M600 63 V549 M640 63 V549 M680 63 V549"/>
+      <path d="M488 110 H712 M488 170 H712 M488 230 H712 M488 290 H712 M488 350 H712 M488 410 H712 M488 470 H712"/>
+    </g>
+    <!-- grid nodes -->
+    <g fill="#0f766e" opacity="0.65">
+      <circle cx="520" cy="110" r="4"/><circle cx="560" cy="110" r="4"/><circle cx="600" cy="110" r="4"/><circle cx="640" cy="110" r="4"/><circle cx="680" cy="110" r="4"/>
+      <circle cx="520" cy="170" r="4"/><circle cx="560" cy="170" r="4"/><circle cx="600" cy="170" r="4"/><circle cx="640" cy="170" r="4"/><circle cx="680" cy="170" r="4"/>
+      <circle cx="520" cy="230" r="4"/><circle cx="560" cy="230" r="4"/><circle cx="600" cy="230" r="4"/><circle cx="640" cy="230" r="4"/><circle cx="680" cy="230" r="4"/>
+      <circle cx="520" cy="290" r="4"/><circle cx="560" cy="290" r="4"/><circle cx="600" cy="290" r="4"/><circle cx="640" cy="290" r="4"/><circle cx="680" cy="290" r="4"/>
+      <circle cx="520" cy="350" r="4"/><circle cx="560" cy="350" r="4"/><circle cx="600" cy="350" r="4"/><circle cx="640" cy="350" r="4"/><circle cx="680" cy="350" r="4"/>
+      <circle cx="520" cy="410" r="4"/><circle cx="560" cy="410" r="4"/><circle cx="600" cy="410" r="4"/><circle cx="640" cy="410" r="4"/><circle cx="680" cy="410" r="4"/>
+      <circle cx="520" cy="470" r="4"/><circle cx="560" cy="470" r="4"/><circle cx="600" cy="470" r="4"/><circle cx="640" cy="470" r="4"/><circle cx="680" cy="470" r="4"/>
+    </g>
+    <!-- touch point: glowing node -->
+    <circle cx="600" cy="290" r="14" fill="#f59e0b"/>
+    <circle cx="600" cy="290" r="8" fill="#ffffff"/>
+    <!-- ripples from the touch point -->
+    <g stroke="#f59e0b" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.9">
+      <circle cx="600" cy="290" r="34"/>
+    </g>
+    <g stroke="#f59e0b" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.55">
+      <circle cx="600" cy="290" r="58"/>
+    </g>
+    <g stroke="#f59e0b" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.3">
+      <circle cx="600" cy="290" r="84"/>
+    </g>
+    <!-- swipe arrow -->
+    <g stroke="#0f4c4c" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M520 450 H660"/>
+      <path d="M640 432 L664 450 L640 468"/>
+    </g>
+  </g>
+  <!-- fingertip coming down onto the touch point -->
+  <g>
+    <path d="M600 60 C575 60 560 82 560 115 L560 205 C560 245 575 265 600 265 C625 265 640 245 640 205 L640 115 C640 82 625 60 600 60 Z" fill="#f2c9a0"/>
+    <path d="M572 130 Q600 118 628 130" stroke="#d9a06b" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="600" cy="258" rx="26" ry="12" fill="#eeb98a"/>
+  </g>
+  <!-- charge sparks -->
+  <g stroke="#f59e0b" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path d="M540 250 L552 232 L544 214"/>
+    <path d="M664 240 L652 224 L662 206"/>
+  </g>
+  <!-- second finger (pinch hint) bottom right -->
+  <g opacity="0.9">
+    <circle cx="880" cy="470" r="46" fill="#f2c9a0"/>
+    <circle cx="880" cy="470" r="46" fill="none" stroke="#0f766e" stroke-width="4" opacity="0.5"/>
+    <path d="M845 470 L915 470 M880 435 L880 505" stroke="#0f766e" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#0f4c4c">
+    <text x="90" y="580">one tap — and the grid knows</text>
+  </g>
+  <!-- small caption dots -->
+  <g fill="#f59e0b">
+    <circle cx="90" cy="180" r="7"/>
+    <circle cx="1120" cy="120" r="7"/>
+    <circle cx="1100" cy="500" r="6"/>
+  </g>
+</svg>
