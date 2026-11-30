@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#d9e8e4"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14486b"/>
+      <stop offset="1" stop-color="#0f4c4c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- sun -->
+  <g>
+    <circle cx="180" cy="120" r="52" fill="#f5c542"/>
+    <circle cx="180" cy="120" r="68" fill="none" stroke="#f5c542" stroke-width="5" opacity="0.5"/>
+    <g stroke="#f5c542" stroke-width="7" stroke-linecap="round">
+      <path d="M180 28 V52"/><path d="M180 188 V212"/>
+      <path d="M88 120 H112"/><path d="M248 120 H272"/>
+      <path d="M115 55 L132 72"/><path d="M228 168 L245 185"/>
+      <path d="M245 55 L228 72"/><path d="M132 168 L115 185"/>
+    </g>
+  </g>
+  <!-- sun rays falling on the panel -->
+  <g stroke="#f5c542" stroke-width="6" stroke-linecap="round" opacity="0.55">
+    <path d="M330 210 L560 330"/><path d="M420 190 L650 315"/><path d="M510 175 L740 300"/>
+  </g>
+  <g fill="#f5c542">
+    <circle cx="330" cy="210" r="7"/><circle cx="420" cy="190" r="7"/><circle cx="510" cy="175" r="7"/>
+  </g>
+  <!-- rooftop panel -->
+  <g>
+    <polygon points="520,330 980,300 1020,520 560,560" fill="url(#panel)" stroke="#0f4c4c" stroke-width="5"/>
+    <!-- cell grid -->
+    <g stroke="#fdf6e3" stroke-width="3" opacity="0.75">
+      <path d="M636 323 L664 543"/><path d="M752 316 L780 536"/><path d="M868 309 L896 529"/>
+      <path d="M548 384 L1000 356"/><path d="M544 444 L1010 416"/><path d="M556 502 L1015 474"/>
+    </g>
+    <!-- glints -->
+    <polygon points="700,340 790,336 760,380 690,384" fill="#fdf6e3" opacity="0.18"/>
+    <polygon points="830,335 900,331 880,370 820,374" fill="#fdf6e3" opacity="0.14"/>
+  </g>
+  <!-- roof line -->
+  <path d="M480 590 L600 520 L1060 545 L1140 590" fill="none" stroke="#0f4c4c" stroke-width="5" opacity="0.35"/>
+  <!-- cable to inverter -->
+  <path d="M600 545 C 560 585, 480 590, 420 585" fill="none" stroke="#0f4c4c" stroke-width="5"/>
+  <!-- inverter box -->
+  <g>
+    <rect x="300" y="520" width="130" height="90" rx="12" fill="#0f4c4c"/>
+    <rect x="314" y="534" width="102" height="62" rx="8" fill="#123f3f"/>
+    <text x="365" y="560" font-family="Georgia, serif" font-size="22" fill="#fdf6e3" text-anchor="middle">DC</text>
+    <text x="365" y="560" font-family="Georgia, serif" font-size="22" fill="#f5c542" text-anchor="middle" opacity="0">DC</text>
+    <path d="M336 572 H394" stroke="#f5c542" stroke-width="3"/>
+    <text x="365" y="592" font-family="Georgia, serif" font-size="22" fill="#f5c542" text-anchor="middle">AC</text>
+    <circle cx="408" cy="536" r="6" fill="#7fc97f"/>
+  </g>
+  <!-- electrons flowing -->
+  <g fill="#f5c542">
+    <circle cx="640" cy="470" r="9"/><circle cx="720" cy="478" r="9"/><circle cx="800" cy="486" r="9"/>
+  </g>
+  <text x="600" y="60" font-family="Georgia, serif" font-size="26" fill="#0f4c4c" text-anchor="middle">Sunlight knocks electrons loose in silicon</text>
+</svg>
