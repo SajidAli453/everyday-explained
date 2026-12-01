@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdeec9"/>
+      <stop offset="0.55" stop-color="#f9d976"/>
+      <stop offset="1" stop-color="#e8f0e4"/>
+    </linearGradient>
+    <linearGradient id="env" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d94f3d"/>
+      <stop offset="0.25" stop-color="#f5c542"/>
+      <stop offset="0.5" stop-color="#0f4c4c"/>
+      <stop offset="0.75" stop-color="#f5c542"/>
+      <stop offset="1" stop-color="#d94f3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- sun -->
+  <circle cx="1020" cy="105" r="52" fill="#f5c542"/>
+  <circle cx="1020" cy="105" r="68" fill="none" stroke="#f5c542" stroke-width="5" opacity="0.5"/>
+  <!-- clouds -->
+  <g fill="#ffffff" opacity="0.85">
+    <ellipse cx="180" cy="130" rx="90" ry="28"/>
+    <ellipse cx="240" cy="112" rx="70" ry="24"/>
+    <ellipse cx="880" cy="240" rx="80" ry="24"/>
+    <ellipse cx="940" cy="222" rx="60" ry="20"/>
+  </g>
+  <!-- ground -->
+  <path d="M0 560 Q300 520 600 555 T1200 545 V630 H0 Z" fill="#7fae6e"/>
+  <path d="M0 585 Q400 560 800 588 T1200 580 V630 H0 Z" fill="#5d9151"/>
+  <!-- distant trees -->
+  <g fill="#3f7040">
+    <circle cx="90" cy="540" r="26"/><rect x="84" y="540" width="12" height="26"/>
+    <circle cx="150" cy="548" r="20"/><rect x="145" y="548" width="10" height="20"/>
+    <circle cx="1120" cy="538" r="24"/><rect x="1115" y="538" width="10" height="24"/>
+  </g>
+  <!-- balloon envelope -->
+  <g>
+    <path d="M600 60 C470 60 400 170 400 260 C400 340 470 400 520 430 L680 430 C730 400 800 340 800 260 C800 170 730 60 600 60 Z" fill="url(#env)"/>
+    <path d="M600 60 C540 60 510 170 510 260 C510 340 550 400 575 430 L625 430 C650 400 690 340 690 260 C690 170 660 60 600 60 Z" fill="#f5c542" opacity="0.55"/>
+    <path d="M600 60 C580 150 580 330 600 430" fill="none" stroke="#0f4c4c" stroke-width="3" opacity="0.5"/>
+    <path d="M520 90 C470 180 470 330 520 420" fill="none" stroke="#0f4c4c" stroke-width="3" opacity="0.35"/>
+    <path d="M680 90 C730 180 730 330 680 420" fill="none" stroke="#0f4c4c" stroke-width="3" opacity="0.35"/>
+  </g>
+  <!-- ropes -->
+  <g stroke="#5b4636" stroke-width="4" stroke-linecap="round">
+    <path d="M520 430 L545 500"/>
+    <path d="M600 430 L600 500"/>
+    <path d="M680 430 L655 500"/>
+  </g>
+  <!-- burner flame -->
+  <g>
+    <path d="M600 470 C575 485 578 505 600 512 C622 505 625 485 600 470 Z" fill="#f08c1e"/>
+    <path d="M600 482 C590 492 592 502 600 506 C608 502 610 492 600 482 Z" fill="#ffd23e"/>
+  </g>
+  <!-- basket -->
+  <g>
+    <rect x="545" y="500" width="110" height="72" rx="8" fill="#a9743f"/>
+    <g stroke="#8a5a2b" stroke-width="3">
+      <path d="M545 520 H655"/><path d="M545 540 H655"/><path d="M545 560 H655"/>
+      <path d="M570 500 V572"/><path d="M600 500 V572"/><path d="M630 500 V572"/>
+    </g>
+    <rect x="545" y="500" width="110" height="72" rx="8" fill="none" stroke="#6e4423" stroke-width="4"/>
+  </g>
+  <!-- birds -->
+  <g stroke="#333333" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M300 200 Q312 190 324 200 Q336 190 348 200"/>
+    <path d="M330 250 Q340 242 350 250 Q360 242 370 250"/>
+  </g>
+</svg>
