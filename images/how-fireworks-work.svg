@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1030"/>
+      <stop offset="0.6" stop-color="#1b2a5e"/>
+      <stop offset="1" stop-color="#3a2d63"/>
+    </linearGradient>
+    <radialGradient id="burstRed" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe9a8"/>
+      <stop offset="0.25" stop-color="#ff6b5e"/>
+      <stop offset="1" stop-color="#ff6b5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="burstGold" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6c9"/>
+      <stop offset="0.3" stop-color="#f5c542"/>
+      <stop offset="1" stop-color="#f5c542" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="burstBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d6f2ff"/>
+      <stop offset="0.3" stop-color="#4fc3e8"/>
+      <stop offset="1" stop-color="#4fc3e8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <!-- stars -->
+  <g fill="#ffffff">
+    <circle cx="80" cy="70" r="2.5"/><circle cx="180" cy="150" r="2"/><circle cx="300" cy="60" r="3"/>
+    <circle cx="430" cy="120" r="2"/><circle cx="520" cy="55" r="2.5"/><circle cx="640" cy="140" r="2"/>
+    <circle cx="760" cy="60" r="2.5"/><circle cx="880" cy="130" r="2"/><circle cx="980" cy="60" r="3"/>
+    <circle cx="1090" cy="150" r="2"/><circle cx="1140" cy="80" r="2.5"/><circle cx="60" cy="260" r="2"/>
+    <circle cx="1150" cy="280" r="2"/><circle cx="250" cy="230" r="1.8"/><circle cx="950" cy="240" r="1.8"/>
+  </g>
+  <!-- moon -->
+  <circle cx="1050" cy="95" r="38" fill="#f7f0d0"/>
+  <circle cx="1038" cy="85" r="8" fill="#e3d9ae"/><circle cx="1062" cy="108" r="6" fill="#e3d9ae"/>
+  <!-- big red burst -->
+  <g>
+    <circle cx="600" cy="250" r="170" fill="url(#burstRed)" opacity="0.55"/>
+    <g stroke="#ff8a7a" stroke-width="5" stroke-linecap="round">
+      <line x1="600" y1="250" x2="600" y2="110"/><line x1="600" y1="250" x2="600" y2="390"/>
+      <line x1="600" y1="250" x2="460" y2="250"/><line x1="600" y1="250" x2="740" y2="250"/>
+      <line x1="600" y1="250" x2="501" y2="151"/><line x1="600" y1="250" x2="699" y2="151"/>
+      <line x1="600" y1="250" x2="501" y2="349"/><line x1="600" y1="250" x2="699" y2="349"/>
+      <line x1="600" y1="250" x2="548" y2="122"/><line x1="600" y1="250" x2="652" y2="122"/>
+      <line x1="600" y1="250" x2="548" y2="378"/><line x1="600" y1="250" x2="652" y2="378"/>
+    </g>
+    <g fill="#ffd166">
+      <circle cx="600" cy="110" r="7"/><circle cx="600" cy="390" r="7"/><circle cx="460" cy="250" r="7"/>
+      <circle cx="740" cy="250" r="7"/><circle cx="501" cy="151" r="7"/><circle cx="699" cy="151" r="7"/>
+      <circle cx="501" cy="349" r="7"/><circle cx="699" cy="349" r="7"/><circle cx="548" cy="122" r="6"/>
+      <circle cx="652" cy="122" r="6"/><circle cx="548" cy="378" r="6"/><circle cx="652" cy="378" r="6"/>
+      <circle cx="600" cy="250" r="12" fill="#fff3c4"/>
+    </g>
+  </g>
+  <!-- gold burst, left -->
+  <g>
+    <circle cx="300" cy="330" r="120" fill="url(#burstGold)" opacity="0.5"/>
+    <g stroke="#f5c542" stroke-width="4" stroke-linecap="round">
+      <line x1="300" y1="330" x2="300" y2="225"/><line x1="300" y1="330" x2="300" y2="435"/>
+      <line x1="300" y1="330" x2="195" y2="330"/><line x1="300" y1="330" x2="405" y2="330"/>
+      <line x1="300" y1="330" x2="226" y2="256"/><line x1="300" y1="330" x2="374" y2="256"/>
+      <line x1="300" y1="330" x2="226" y2="404"/><line x1="300" y1="330" x2="374" y2="404"/>
+    </g>
+    <g fill="#fff0a0">
+      <circle cx="300" cy="225" r="6"/><circle cx="300" cy="435" r="6"/><circle cx="195" cy="330" r="6"/>
+      <circle cx="405" cy="330" r="6"/><circle cx="226" cy="256" r="6"/><circle cx="374" cy="256" r="6"/>
+      <circle cx="226" cy="404" r="6"/><circle cx="374" cy="404" r="6"/><circle cx="300" cy="330" r="10"/>
+    </g>
+  </g>
+  <!-- blue burst, right -->
+  <g>
+    <circle cx="900" cy="330" r="120" fill="url(#burstBlue)" opacity="0.5"/>
+    <g stroke="#7fd4f2" stroke-width="4" stroke-linecap="round">
+      <line x1="900" y1="330" x2="900" y2="225"/><line x1="900" y1="330" x2="900" y2="435"/>
+      <line x1="900" y1="330" x2="795" y2="330"/><line x1="900" y1="330" x2="1005" y2="330"/>
+      <line x1="900" y1="330" x2="826" y2="256"/><line x1="900" y1="330" x2="974" y2="256"/>
+      <line x1="900" y1="330" x2="826" y2="404"/><line x1="900" y1="330" x2="974" y2="404"/>
+    </g>
+    <g fill="#d6f2ff">
+      <circle cx="900" cy="225" r="6"/><circle cx="900" cy="435" r="6"/><circle cx="795" cy="330" r="6"/>
+      <circle cx="1005" cy="330" r="6"/><circle cx="826" cy="256" r="6"/><circle cx="974" cy="256" r="6"/>
+      <circle cx="826" cy="404" r="6"/><circle cx="974" cy="404" r="6"/><circle cx="900" cy="330" r="10"/>
+    </g>
+  </g>
+  <!-- rising rocket trails -->
+  <g stroke="#ffd166" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8">
+    <path d="M180 560 Q200 470 190 400"/>
+    <path d="M1030 560 Q1010 480 1020 420"/>
+  </g>
+  <circle cx="190" cy="395" r="5" fill="#ffd166"/><circle cx="1020" cy="415" r="5" fill="#ffd166"/>
+  <!-- skyline -->
+  <g fill="#141a38">
+    <rect x="0" y="500" width="120" height="130"/><rect x="140" y="530" width="90" height="100"/>
+    <rect x="250" y="480" width="110" height="150"/><rect x="380" y="540" width="80" height="90"/>
+    <rect x="760" y="520" width="100" height="110"/><rect x="880" y="490" width="110" height="140"/>
+    <rect x="1010" y="535" width="80" height="95"/><rect x="1110" y="505" width="90" height="125"/>
+  </g>
+  <g fill="#ffd166" opacity="0.85">
+    <rect x="30" y="530" width="10" height="12"/><rect x="60" y="560" width="10" height="12"/>
+    <rect x="280" y="510" width="10" height="12"/><rect x="320" y="550" width="10" height="12"/>
+    <rect x="910" y="520" width="10" height="12"/><rect x="940" y="560" width="10" height="12"/>
+    <rect x="1140" y="535" width="10" height="12"/>
+  </g>
+  <!-- crowd silhouettes -->
+  <g fill="#0a0e24">
+    <circle cx="520" cy="580" r="14"/><path d="M500 630 v-28 q20 -14 40 0 v28 Z"/>
+    <circle cx="580" cy="575" r="14"/><path d="M560 630 v-30 q20 -14 40 0 v30 Z"/>
+    <circle cx="640" cy="582" r="13"/><path d="M621 630 v-27 q19 -13 38 0 v27 Z"/>
+    <circle cx="700" cy="578" r="14"/><path d="M680 630 v-29 q20 -14 40 0 v29 Z"/>
+  </g>
+</svg>
