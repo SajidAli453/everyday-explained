@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#cfe4de"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#c9d8d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- sun -->
+  <g>
+    <circle cx="150" cy="110" r="48" fill="#f5c542"/>
+    <circle cx="150" cy="110" r="64" fill="none" stroke="#f5c542" stroke-width="5" opacity="0.5"/>
+    <g stroke="#f5c542" stroke-width="7" stroke-linecap="round">
+      <path d="M150 34 V56"/><path d="M150 164 V186"/>
+      <path d="M74 110 H96"/><path d="M204 110 H226"/>
+      <path d="M96 56 L112 72"/><path d="M188 148 L204 164"/>
+      <path d="M204 56 L188 72"/><path d="M112 148 L96 164"/>
+    </g>
+  </g>
+  <!-- clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="880" cy="90" rx="90" ry="26"/>
+    <ellipse cx="950" cy="75" rx="60" ry="22"/>
+    <ellipse cx="820" cy="78" rx="55" ry="20"/>
+    <ellipse cx="480" cy="150" rx="70" ry="20"/>
+    <ellipse cx="540" cy="138" rx="48" ry="17"/>
+  </g>
+  <!-- wind flow lines -->
+  <g stroke="#0f4c4c" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.45">
+    <path d="M60 220 C 220 190, 380 230, 540 200"/>
+    <path d="M80 260 C 260 235, 420 270, 600 245"/>
+    <path d="M640 190 C 800 165, 960 200, 1140 175"/>
+  </g>
+  <g fill="#0f4c4c" opacity="0.45">
+    <path d="M540 200 l-24 -8 6 16 z"/>
+    <path d="M600 245 l-24 -8 6 16 z"/>
+    <path d="M1140 175 l-24 -8 6 16 z"/>
+  </g>
+  <!-- distant hill -->
+  <path d="M0 470 C 250 400, 450 430, 700 380 C 900 340, 1050 400, 1200 370 L1200 630 L0 630 Z" fill="#a8c8b8"/>
+  <!-- near hill -->
+  <path d="M0 540 C 300 470, 600 520, 900 480 C 1020 462, 1120 490, 1200 480 L1200 630 L0 630 Z" fill="#7fae8f"/>
+  <!-- small house -->
+  <g>
+    <rect x="950" y="520" width="110" height="70" fill="#fdf6e3" stroke="#0f4c4c" stroke-width="4"/>
+    <polygon points="940,522 1005,470 1070,522" fill="#0f4c4c"/>
+    <rect x="992" y="548" width="26" height="42" fill="#0f4c4c"/>
+    <rect x="962" y="536" width="24" height="24" fill="#7fc97f" stroke="#0f4c4c" stroke-width="3"/>
+    <rect x="1024" y="536" width="24" height="24" fill="#7fc97f" stroke="#0f4c4c" stroke-width="3"/>
+  </g>
+  <!-- power line from turbine to house -->
+  <path d="M700 470 C 800 500, 880 500, 950 512" fill="none" stroke="#0f4c4c" stroke-width="4"/>
+  <!-- turbine 1 (main, centre-left) -->
+  <g>
+    <polygon points="398,580 412,580 408,300 402,300" fill="url(#tower)" stroke="#0f4c4c" stroke-width="3"/>
+    <circle cx="405" cy="290" r="16" fill="#fdf6e3" stroke="#0f4c4c" stroke-width="4"/>
+    <g fill="#fdf6e3" stroke="#0f4c4c" stroke-width="3" stroke-linejoin="round">
+      <path d="M405 290 L 405 130 L 418 288 Z"/>
+      <path d="M405 290 L 545 375 L 418 298 Z"/>
+      <path d="M405 290 L 265 375 L 392 298 Z"/>
+    </g>
+    <circle cx="405" cy="290" r="7" fill="#0f4c4c"/>
+  </g>
+  <!-- turbine 2 (right, taller) -->
+  <g>
+    <polygon points="688,580 706,580 700,180 694,180" fill="url(#tower)" stroke="#0f4c4c" stroke-width="3"/>
+    <circle cx="697" cy="170" r="15" fill="#fdf6e3" stroke="#0f4c4c" stroke-width="4"/>
+    <g fill="#fdf6e3" stroke="#0f4c4c" stroke-width="3" stroke-linejoin="round">
+      <path d="M697 170 L 697 30 L 709 168 Z"/>
+      <path d="M697 170 L 818 242 L 708 177 Z"/>
+      <path d="M697 170 L 576 242 L 686 177 Z"/>
+    </g>
+    <circle cx="697" cy="170" r="7" fill="#0f4c4c"/>
+  </g>
+  <!-- turbine 3 (small, far left) -->
+  <g opacity="0.85">
+    <polygon points="128,560 138,560 135,420 131,420" fill="url(#tower)" stroke="#0f4c4c" stroke-width="3"/>
+    <circle cx="133" cy="412" r="10" fill="#fdf6e3" stroke="#0f4c4c" stroke-width="3"/>
+    <g fill="#fdf6e3" stroke="#0f4c4c" stroke-width="2" stroke-linejoin="round">
+      <path d="M133 412 L 133 320 L 142 410 Z"/>
+      <path d="M133 412 L 214 462 L 141 418 Z"/>
+      <path d="M133 412 L 52 462 L 125 418 Z"/>
+    </g>
+    <circle cx="133" cy="412" r="5" fill="#0f4c4c"/>
+  </g>
+  <text x="600" y="60" font-family="Georgia, serif" font-size="26" fill="#0f4c4c" text-anchor="middle">Moving air, turned into electricity</text>
+</svg>
