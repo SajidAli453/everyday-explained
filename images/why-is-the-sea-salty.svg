@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#cfe4de"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a8ea5"/>
+      <stop offset="1" stop-color="#0f4c4c"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cc4d8"/>
+      <stop offset="1" stop-color="#3a8ea5"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fbf6f"/>
+      <stop offset="1" stop-color="#5d9b4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- sun -->
+  <g>
+    <circle cx="1020" cy="105" r="48" fill="#f5c542"/>
+    <circle cx="1020" cy="105" r="64" fill="none" stroke="#f5c542" stroke-width="5" opacity="0.5"/>
+    <g stroke="#f5c542" stroke-width="7" stroke-linecap="round">
+      <path d="M1020 29 V51"/><path d="M1020 159 V181"/>
+      <path d="M944 105 H966"/><path d="M1074 105 H1096"/>
+      <path d="M966 51 L982 67"/><path d="M1058 143 L1074 159"/>
+      <path d="M1074 51 L1058 67"/><path d="M982 143 L966 159"/>
+    </g>
+  </g>
+  <!-- clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="300" cy="95" rx="90" ry="26"/>
+    <ellipse cx="370" cy="80" rx="60" ry="22"/>
+    <ellipse cx="240" cy="83" rx="55" ry="20"/>
+    <ellipse cx="640" cy="150" rx="70" ry="20"/>
+    <ellipse cx="700" cy="138" rx="48" ry="17"/>
+  </g>
+  <!-- distant hills -->
+  <path d="M0 330 Q 180 250 360 315 T 720 300 T 1200 320 L1200 630 L0 630 Z" fill="url(#hill)" opacity="0.55"/>
+  <path d="M0 380 Q 220 310 460 365 T 900 355 T 1200 375 L1200 630 L0 630 Z" fill="url(#hill)"/>
+  <!-- river winding from the hills down to the sea -->
+  <path d="M430 330 C 400 380, 480 400, 450 440 C 420 480, 520 500, 500 540 C 490 570, 560 585, 580 620 L 700 620 C 660 580, 610 560, 620 520 C 630 480, 560 460, 580 420 C 600 380, 520 360, 540 330 Z" fill="url(#river)"/>
+  <!-- sea -->
+  <path d="M0 470 Q 300 445 600 465 T 1200 460 L1200 630 L0 630 Z" fill="url(#sea)"/>
+  <!-- waves -->
+  <g stroke="#ffffff" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.75">
+    <path d="M80 510 Q 140 495 200 510 T 320 510"/>
+    <path d="M700 500 Q 760 485 820 500 T 940 500"/>
+    <path d="M420 560 Q 480 545 540 560 T 660 560"/>
+    <path d="M900 575 Q 960 560 1020 575 T 1140 575"/>
+  </g>
+  <!-- sandy shore -->
+  <path d="M0 470 Q 300 445 600 465 T 1200 460 L1200 500 Q 900 485 600 500 T 0 505 Z" fill="#f2e3b3"/>
+  <!-- salt crystals on the sand -->
+  <g fill="#ffffff" stroke="#d9c98f" stroke-width="2">
+    <polygon points="180,505 196,480 212,505 196,528"/>
+    <polygon points="230,512 242,494 254,512 242,528"/>
+    <polygon points="980,498 994,476 1008,498 994,518"/>
+    <polygon points="1030,510 1040,496 1050,510 1040,522"/>
+  </g>
+  <!-- rain drops falling on the hills, feeding the river -->
+  <g stroke="#3a8ea5" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <path d="M250 200 L242 224"/><path d="M300 180 L292 204"/><path d="M350 210 L342 234"/>
+    <path d="M620 200 L612 224"/><path d="M670 180 L662 204"/>
+  </g>
+  <!-- small boat on the sea -->
+  <g>
+    <path d="M830 520 L930 520 L905 545 L855 545 Z" fill="#b3552e"/>
+    <rect x="876" y="470" width="6" height="52" fill="#5a3a28"/>
+    <path d="M884 472 L884 516 L940 516 Z" fill="#fdf6e3"/>
+  </g>
+</svg>
