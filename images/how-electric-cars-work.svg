@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#cfe4de"/>
+    </linearGradient>
+    <linearGradient id="car" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e7d7b"/>
+      <stop offset="1" stop-color="#0f4c4c"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe3e0"/>
+      <stop offset="1" stop-color="#7fb8b5"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6c453"/>
+      <stop offset="1" stop-color="#e25822"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- sky and road -->
+  <rect x="0" y="0" width="1200" height="420" fill="#f2e8d5"/>
+  <rect x="0" y="420" width="1200" height="210" fill="#8a94a0"/>
+  <rect x="0" y="420" width="1200" height="10" fill="#6b7683"/>
+  <rect x="60" y="520" width="140" height="12" rx="6" fill="#f4f1ea"/>
+  <rect x="1000" y="520" width="140" height="12" rx="6" fill="#f4f1ea"/>
+  <!-- charging post -->
+  <rect x="950" y="150" width="110" height="280" rx="16" fill="#f4f1ea" stroke="#0f4c4c" stroke-width="4"/>
+  <rect x="975" y="180" width="60" height="90" rx="10" fill="#0f4c4c"/>
+  <polygon points="1010,195 990,228 1004,228 994,262 1022,224 1006,224 1020,195" fill="#f6c453"/>
+  <rect x="975" y="290" width="60" height="14" rx="7" fill="#c9b18c"/>
+  <rect x="975" y="316" width="60" height="14" rx="7" fill="#c9b18c"/>
+  <!-- cable from post to car -->
+  <path d="M950 340 q-90 90 -190 110" fill="none" stroke="#3c444a" stroke-width="10" stroke-linecap="round"/>
+  <!-- car body -->
+  <g>
+    <path d="M180 430 L200 350 Q210 330 235 325 L330 300 Q380 285 430 285 L560 285 Q640 285 700 310 L760 340 Q800 355 820 380 L830 430 Q830 445 810 445 L190 445 Q180 445 180 430 Z" fill="url(#car)"/>
+    <!-- windows -->
+    <path d="M350 305 L430 305 L440 340 L350 340 Z" fill="url(#glass)"/>
+    <path d="M460 305 L560 305 Q610 305 650 330 L660 340 L460 340 Z" fill="url(#glass)"/>
+    <!-- door lines -->
+    <line x1="440" y1="350" x2="440" y2="440" stroke="#0a3a3a" stroke-width="3"/>
+    <line x1="620" y1="350" x2="620" y2="440" stroke="#0a3a3a" stroke-width="3"/>
+    <!-- handles -->
+    <rect x="470" y="362" width="46" height="9" rx="4" fill="#f4f1ea"/>
+    <rect x="650" y="362" width="46" height="9" rx="4" fill="#f4f1ea"/>
+    <!-- headlight and tail light -->
+    <ellipse cx="815" cy="390" rx="18" ry="10" fill="#ffe08a"/>
+    <ellipse cx="195" cy="390" rx="12" ry="10" fill="#e25822"/>
+    <!-- charging port glow -->
+    <circle cx="740" cy="415" r="14" fill="#f6c453"/>
+    <circle cx="740" cy="415" r="7" fill="#e25822"/>
+    <!-- battery pack under the floor -->
+    <rect x="300" y="445" width="380" height="34" rx="10" fill="#0f4c4c" stroke="#f6c453" stroke-width="3"/>
+    <line x1="360" y1="445" x2="360" y2="479" stroke="#f6c453" stroke-width="3"/>
+    <line x1="430" y1="445" x2="430" y2="479" stroke="#f6c453" stroke-width="3"/>
+    <line x1="500" y1="445" x2="500" y2="479" stroke="#f6c453" stroke-width="3"/>
+    <line x1="570" y1="445" x2="570" y2="479" stroke="#f6c453" stroke-width="3"/>
+    <line x1="640" y1="445" x2="640" y2="479" stroke="#f6c453" stroke-width="3"/>
+    <!-- wheels -->
+    <circle cx="300" cy="445" r="52" fill="#3c444a"/>
+    <circle cx="300" cy="445" r="26" fill="#c9ced3"/>
+    <circle cx="300" cy="445" r="9" fill="#0f4c4c"/>
+    <circle cx="700" cy="445" r="52" fill="#3c444a"/>
+    <circle cx="700" cy="445" r="26" fill="#c9ced3"/>
+    <circle cx="700" cy="445" r="9" fill="#0f4c4c"/>
+  </g>
+  <!-- lightning bolt above the car -->
+  <polygon points="520,60 470,140 505,140 480,215 560,125 522,125 555,60" fill="url(#bolt)"/>
+  <!-- motion lines -->
+  <line x1="90" y1="360" x2="150" y2="360" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <line x1="60" y1="395" x2="130" y2="395" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+</svg>
