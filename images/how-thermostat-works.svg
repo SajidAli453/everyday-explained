@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#cfe4de"/>
+    </linearGradient>
+    <linearGradient id="dial" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f1ea"/>
+      <stop offset="1" stop-color="#d9d2c2"/>
+    </linearGradient>
+    <linearGradient id="rad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e7d7b"/>
+      <stop offset="1" stop-color="#0f4c4c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- wall and floor -->
+  <rect x="0" y="0" width="1200" height="470" fill="#f2e8d5"/>
+  <rect x="0" y="470" width="1200" height="160" fill="#b09a7a"/>
+  <rect x="0" y="470" width="1200" height="12" fill="#8a7658"/>
+  <!-- picture frame on wall -->
+  <rect x="880" y="70" width="200" height="140" rx="8" fill="#f4f1ea" stroke="#0f4c4c" stroke-width="5"/>
+  <circle cx="980" cy="140" r="42" fill="#f6c453"/>
+  <rect x="905" y="175" width="150" height="10" rx="5" fill="#2e7d7b"/>
+  <!-- thermostat: round dial on wall -->
+  <circle cx="450" cy="215" r="150" fill="url(#dial)" stroke="#0f4c4c" stroke-width="6"/>
+  <circle cx="450" cy="215" r="118" fill="#ffffff" stroke="#d9d2c2" stroke-width="3"/>
+  <!-- tick marks -->
+  <g stroke="#0f4c4c" stroke-width="5" stroke-linecap="round">
+    <line x1="450" y1="112" x2="450" y2="132"/>
+    <line x1="540" y1="140" x2="528" y2="156"/>
+    <line x1="553" y1="215" x2="533" y2="215"/>
+    <line x1="540" y1="290" x2="528" y2="274"/>
+    <line x1="450" y1="318" x2="450" y2="298"/>
+    <line x1="360" y1="290" x2="372" y2="274"/>
+    <line x1="347" y1="215" x2="367" y2="215"/>
+    <line x1="360" y1="140" x2="372" y2="156"/>
+  </g>
+  <!-- temperature display -->
+  <text x="450" y="205" text-anchor="middle" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="#0f4c4c">21°</text>
+  <text x="450" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2e7d7b">HEATING ON</text>
+  <!-- flame indicator -->
+  <path d="M 450 268 c 10 -12 16 -20 16 -30 a 16 16 0 1 1 -32 0 c 0 10 6 18 16 30 z" fill="#e25822"/>
+  <!-- radiator -->
+  <g>
+    <rect x="300" y="400" width="600" height="150" rx="14" fill="url(#rad)" stroke="#0a3533" stroke-width="4"/>
+    <g fill="#0f4c4c">
+      <rect x="340" y="415" width="28" height="120" rx="10"/>
+      <rect x="400" y="415" width="28" height="120" rx="10"/>
+      <rect x="460" y="415" width="28" height="120" rx="10"/>
+      <rect x="520" y="415" width="28" height="120" rx="10"/>
+      <rect x="580" y="415" width="28" height="120" rx="10"/>
+      <rect x="640" y="415" width="28" height="120" rx="10"/>
+      <rect x="700" y="415" width="28" height="120" rx="10"/>
+      <rect x="760" y="415" width="28" height="120" rx="10"/>
+      <rect x="820" y="415" width="28" height="120" rx="10"/>
+    </g>
+    <rect x="330" y="540" width="14" height="34" fill="#0a3533"/>
+    <rect x="856" y="540" width="14" height="34" fill="#0a3533"/>
+  </g>
+  <!-- heat waves rising from radiator -->
+  <g fill="none" stroke="#e25822" stroke-width="7" stroke-linecap="round" opacity="0.85">
+    <path d="M 380 380 q 12 -18 0 -36 q -12 -18 0 -36"/>
+    <path d="M 480 380 q 12 -18 0 -36 q -12 -18 0 -36"/>
+    <path d="M 580 380 q 12 -18 0 -36 q -12 -18 0 -36"/>
+    <path d="M 680 380 q 12 -18 0 -36 q -12 -18 0 -36"/>
+    <path d="M 780 380 q 12 -18 0 -36 q -12 -18 0 -36"/>
+  </g>
+  <!-- small sun / cold snowflake contrast -->
+  <g opacity="0.9">
+    <circle cx="105" cy="110" r="34" fill="#f6c453"/>
+    <g stroke="#e25822" stroke-width="5" stroke-linecap="round">
+      <line x1="105" y1="62" x2="105" y2="76"/>
+      <line x1="105" y1="144" x2="105" y2="158"/>
+      <line x1="57" y1="110" x2="71" y2="110"/>
+      <line x1="139" y1="110" x2="153" y2="110"/>
+    </g>
+  </g>
+</svg>
