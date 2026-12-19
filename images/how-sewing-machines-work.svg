@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf6e3"/><stop offset="1" stop-color="#cfe4de"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="500" width="1200" height="130" fill="#b09a7a"/>
+  <rect x="0" y="500" width="1200" height="12" fill="#8a7658"/>
+  <!-- machine body -->
+  <path d="M 250 500 L 250 170 Q 250 120 310 120 L 800 120 Q 860 120 860 185 L 860 330 L 740 330 L 740 250 L 390 250 L 390 500 Z" fill="#0f4c4c"/>
+  <rect x="215" y="470" width="700" height="42" rx="12" fill="#2e7d7b"/>
+  <circle cx="905" cy="215" r="62" fill="none" stroke="#0f4c4c" stroke-width="16"/>
+  <circle cx="905" cy="215" r="12" fill="#0f4c4c"/>
+  <!-- spool and thread -->
+  <rect x="470" y="62" width="70" height="58" rx="8" fill="#f6c453" stroke="#0f4c4c" stroke-width="6"/>
+  <path d="M 505 120 L 640 170 L 795 250 L 800 400" stroke="#c0392b" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- needle and presser foot -->
+  <rect x="792" y="330" width="16" height="120" fill="#d9d9d9" stroke="#0f4c4c" stroke-width="4"/>
+  <path d="M 800 450 L 800 478" stroke="#0f4c4c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 745 462 L 855 462" stroke="#0f4c4c" stroke-width="12" stroke-linecap="round"/>
+  <!-- fabric with stitches -->
+  <rect x="560" y="478" width="520" height="34" fill="#ffffff" stroke="#0f4c4c" stroke-width="5"/>
+  <path d="M 590 495 L 1040 495" stroke="#c0392b" stroke-width="7" stroke-dasharray="26 16" stroke-linecap="round"/>
+  <!-- bobbin below -->
+  <circle cx="800" cy="560" r="34" fill="#f6c453" stroke="#0f4c4c" stroke-width="6"/>
+  <circle cx="800" cy="560" r="12" fill="#fdf6e3" stroke="#0f4c4c" stroke-width="4"/>
+  <path d="M 800 526 L 800 512" stroke="#c0392b" stroke-width="5" stroke-dasharray="6 6"/>
+</svg>
