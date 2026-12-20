@@ -64,3 +64,7 @@ h1,h2,h3{font-family:Georgia,serif;color:#123f3a;line-height:1.3}
 
 .hero-img{margin:8px 0 20px}
 .hero-img img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid #e5ddd0;background:#fff}
+
+.revbid-ad { text-align:center; margin:16px auto; }
+.revbid-mobile-only { display:none; }
+@media (max-width:760px) { .revbid-desktop-only { display:none; } .revbid-mobile-only { display:block; } }
