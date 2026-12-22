@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f7f0df"/>
+<circle cx="600" cy="315" r="255" fill="#e9dfc6"/>
+<!-- shackle open -->
+<path d="M470 300 V190 a130 130 0 0 1 260 0" fill="none" stroke="#134e4a" stroke-width="46" stroke-linecap="round"/>
+<path d="M730 190 v55" stroke="#134e4a" stroke-width="46" stroke-linecap="round"/>
+<!-- body -->
+<rect x="405" y="295" width="390" height="245" rx="34" fill="#0f766e"/>
+<rect x="405" y="295" width="390" height="245" rx="34" fill="none" stroke="#134e4a" stroke-width="8"/>
+<circle cx="600" cy="395" r="42" fill="#f7f0df"/>
+<path d="M582 420 h36 l10 72 h-56 z" fill="#f7f0df"/>
+<!-- pins hint -->
+<g fill="#f2c14e"><circle cx="500" cy="345" r="10"/><circle cx="550" cy="345" r="10"/><circle cx="600" cy="345" r="10"/><circle cx="650" cy="345" r="10"/><circle cx="700" cy="345" r="10"/></g>
+<!-- key -->
+<g transform="rotate(-28 880 450)" stroke="#b45309" fill="none" stroke-width="20" stroke-linecap="round">
+<circle cx="820" cy="450" r="48"/>
+<path d="M868 450 h150 M970 450 v42 M1018 450 v58"/>
+</g>
+<text x="600" y="592" font-family="Georgia, serif" font-size="34" fill="#134e4a" text-anchor="middle">Pins, springs and a shear line</text>
+</svg>
