@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f7f0df"/>
+<circle cx="600" cy="315" r="255" fill="#e9dfc6"/>
+<g fill="none" stroke="#134e4a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<rect x="330" y="110" width="250" height="210" rx="24" fill="#ffffff"/>
+<path d="M330 330 h360 c0 95 -70 150 -175 150 h-55" fill="#ffffff"/>
+<path d="M460 480 v55 h150 v-55" fill="#ffffff"/>
+<path d="M610 480 c70 0 105 25 105 60" stroke="#b45309"/>
+</g>
+<path d="M355 165 h200 v120 h-200 z" fill="#7dd3d8" opacity="0.75"/>
+<path d="M380 355 h285 c-8 58 -58 92 -132 92 h-40 c-62 0 -105 -38 -113 -92z" fill="#7dd3d8" opacity="0.8"/>
+<path d="M455 285 v45 M505 285 v45" stroke="#0f766e" stroke-width="10" stroke-linecap="round"/>
+<circle cx="405" cy="205" r="26" fill="#b45309"/>
+<path d="M405 205 v55" stroke="#134e4a" stroke-width="9" stroke-linecap="round"/>
+<path d="M715 405 c55 8 82 38 82 82" fill="none" stroke="#0f766e" stroke-width="12" stroke-linecap="round" stroke-dasharray="4 20"/>
+<text x="600" y="592" font-family="Georgia, serif" font-size="34" fill="#134e4a" text-anchor="middle">Gravity, a siphon, and a seal of water</text>
+</svg>
