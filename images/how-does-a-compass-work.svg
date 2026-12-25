@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f7f0df"/>
+<circle cx="600" cy="300" r="240" fill="#e9dfc6"/>
+<circle cx="600" cy="300" r="205" fill="#ffffff" stroke="#134e4a" stroke-width="12"/>
+<g stroke="#134e4a" stroke-width="8" stroke-linecap="round">
+<path d="M600 115 v34 M600 451 v34 M415 300 h34 M751 300 h34"/>
+<path d="M470 170 l24 24 M706 406 l24 24 M730 170 l-24 24 M494 406 l-24 24" stroke-width="6"/>
+</g>
+<path d="M600 145 L645 300 L600 340 L555 300 Z" fill="#b45309"/>
+<path d="M600 455 L555 300 L600 340 L645 300 Z" fill="#134e4a" opacity="0.85"/>
+<circle cx="600" cy="300" r="20" fill="#134e4a"/>
+<text x="600" y="100" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#b45309" text-anchor="middle">N</text>
+<text x="600" y="592" font-family="Georgia, serif" font-size="34" fill="#134e4a" text-anchor="middle">A small magnet following a planet-sized one</text>
+</svg>
