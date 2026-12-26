@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f7f0df"/>
+<circle cx="600" cy="290" r="240" fill="#e9dfc6"/>
+<g transform="rotate(35 600 290)">
+<rect x="555" y="40" width="90" height="330" rx="28" fill="#134e4a"/>
+<rect x="555" y="40" width="90" height="70" rx="28" fill="#b45309"/>
+<path d="M555 370 L645 370 L618 470 L582 470 Z" fill="#d6c9a8" stroke="#134e4a" stroke-width="8" stroke-linejoin="round"/>
+</g>
+<circle cx="735" cy="455" r="34" fill="#ffffff" stroke="#134e4a" stroke-width="10"/>
+<path d="M180 520 C 380 470, 560 545, 760 500 S 980 470, 1040 505" fill="none" stroke="#134e4a" stroke-width="14" stroke-linecap="round"/>
+<text x="600" y="592" font-family="Georgia, serif" font-size="34" fill="#134e4a" text-anchor="middle">A tiny rolling ball that meters the ink</text>
+</svg>
