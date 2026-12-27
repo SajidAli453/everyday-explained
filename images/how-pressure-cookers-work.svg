@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f7f0df"/>
+<circle cx="600" cy="300" r="245" fill="#e9dfc6"/>
+<path d="M600 70 C 560 120, 640 150, 600 205" fill="none" stroke="#b45309" stroke-width="16" stroke-linecap="round"/>
+<path d="M510 85 C 480 125, 540 150, 510 200" fill="none" stroke="#134e4a" stroke-width="12" stroke-linecap="round" opacity="0.65"/>
+<path d="M690 85 C 660 125, 720 150, 690 200" fill="none" stroke="#134e4a" stroke-width="12" stroke-linecap="round" opacity="0.65"/>
+<rect x="370" y="215" width="460" height="48" rx="24" fill="#134e4a"/>
+<rect x="565" y="180" width="70" height="45" rx="12" fill="#b45309"/>
+<path d="M390 263 L810 263 L770 500 Q765 535 725 535 L475 535 Q435 535 430 500 Z" fill="#ffffff" stroke="#134e4a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M390 330 Q600 300 810 330" fill="none" stroke="#b45309" stroke-width="12"/>
+<circle cx="600" cy="425" r="42" fill="#f7f0df" stroke="#134e4a" stroke-width="8"/>
+<path d="M600 425 L600 398 M600 425 L622 438" stroke="#134e4a" stroke-width="8" stroke-linecap="round"/>
+<rect x="285" y="285" width="95" height="28" rx="14" fill="#134e4a"/>
+<rect x="820" y="285" width="95" height="28" rx="14" fill="#134e4a"/>
+<text x="600" y="592" font-family="Georgia, serif" font-size="34" fill="#134e4a" text-anchor="middle">Trapped steam raises the boiling point</text>
+</svg>
